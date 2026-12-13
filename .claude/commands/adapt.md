@@ -34,7 +34,7 @@ description: テンプレをこのプロジェクト用に書き換える（持�
 ## 4. 片付けと版番号
 1. テンプレ専用のものを消す: `scripts/install.sh`、`.claude/templates/`、`examples/`（参考に残したいと言われたら残す）、`.claude/catalog/`（使わなかった分。後で足すかもしれないなら残してよい）、テンプレの `README.md`（プロジェクトの README に書き換える）、テンプレ自身の `VERSION`（版番号ファイルを別に使う場合）。
 2. 版番号ファイル（`Cargo.toml` / `package.json` / `pyproject.toml`、無ければ `VERSION`）を `0.1.0` にする。
-3. version-registry スキルで台帳を照合し、未登録なら新規登録する。
+3. `docs/VERSIONS.md` のテンプレの行を消して、version-registry スキルで台帳を照合し、このプロジェクトとして新規登録する。
 4. `python3 scripts/compliance.py` と `bash scripts/check.sh` が動くことを確認する。
 
 ## 5. 報告

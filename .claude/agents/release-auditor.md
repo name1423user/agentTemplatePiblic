@@ -11,7 +11,7 @@ model: inherit
 1. `python3 scripts/compliance.py` の結果（サイズ上限・禁止パターン・必須ファイル・秘密情報）。
 2. 最新の検証（`docs/PROGRESS.md` の先頭行）で全項目合格か。古ければ `bash scripts/check.sh` を回す。
 3. git の履歴全体に秘密情報がない（`git log -p` を秘密のパターンで検索）。
-4. 版番号ファイルの値と台帳 版の台帳 の値が一致している（version-registry スキルの照合手順）。
+4. 版番号ファイルの値と台帳 docs/VERSIONS.md の値が一致している（version-registry スキルの照合手順）。
 5. CLAUDE.md の「リリース・提出」に書かれた手順・要件を1つずつ確認する。
 6. ライセンス・README など、公開に必要なものがそろっている。
 
